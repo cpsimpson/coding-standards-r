@@ -1,0 +1,26 @@
+
+# R / RStudio
+.Rhistory
+.Rproj.user/
+.Ruserdata
+.Rprofile.user
+
+# renv
+renv/library/
+renv/staging/
+.Rprofile # (if you keep a project-specific one, remove this ignore)
+renv/.cache/
+
+# Outputs
+outputs/
+figures/
+cache/
+*_cache/
+*.html
+*.pdf
+*.png
+*.jpg
+
+# OS cruft
+.DS_Store
+Thumbs.db

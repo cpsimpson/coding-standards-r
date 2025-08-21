@@ -1,0 +1,12 @@
+project:
+  type: website
+  output-dir: _site
+
+format:
+  html:
+    theme: default
+    toc: true
+    number-sections: false
+
+execute:
+  freeze: auto

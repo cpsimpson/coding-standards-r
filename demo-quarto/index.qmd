@@ -1,0 +1,45 @@
+---
+title: "R Package Standards — Demo"
+format: html
+---
+
+This minimal Quarto page demonstrates the recommended setup chunk and usage.
+
+```{r}
+#| label: setup
+#| include: false
+options(warn = 1)
+if (requireNamespace("renv", quietly = TRUE)) renv::activate()
+
+suppressPackageStartupMessages({
+  library(dplyr)
+  library(conflicted)
+})
+conflict_prefer("filter", "dplyr")
+conflict_prefer("lag", "dplyr")
+```
+
+## Example plot (explicit `pkg::fun()`)
+
+```{r}
+# Generate a small dataset
+set.seed(1)
+df <- data.frame(
+  x = rnorm(100),
+  y = rnorm(100)
+)
+
+# Plot with explicit namespace usage
+p <- ggplot2::ggplot(df, ggplot2::aes(x, y)) + ggplot2::geom_point()
+p
+```
+
+## Session info
+
+```{r}
+if (requireNamespace("sessioninfo", quietly = TRUE)) {
+  sessioninfo::session_info()
+} else {
+  sessionInfo()
+}
+```

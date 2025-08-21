@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The documentation, markdown standards, and written guidance in this repository
+are licensed under CC BY 4.0. You are free to share and adapt the material for any
+purpose, even commercially, as long as attribution is given.
+
+Attribution: Caroline Simpson, 2025.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
