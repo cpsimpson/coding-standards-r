@@ -37,3 +37,43 @@ project (or `git submodule` it) and adapt as needed.
 - `.github/CODEOWNERS` — Default ownership (replace with your handle)
 - `.github/PULL_REQUEST_TEMPLATE.md` — Reviewer-friendly PR checklist
 - `demo-quarto/` — Minimal Quarto project using the setup chunk
+
+
+---
+
+## GitHub Pages Deployment
+
+This repository includes a GitHub Actions workflow that will build and publish the Quarto demo site
+(`demo-quarto/`) to GitHub Pages.
+
+### Setup
+1. Make sure your default branch is `main`.
+2. In your repository settings, enable **Pages** → **Deploy from a branch** and select `gh-pages`.
+3. Push to `main`. The workflow (`.github/workflows/quarto-publish.yml`) will:
+   - Render the Quarto site in `demo-quarto/`.
+   - Deploy it to the `gh-pages` branch via `peaceiris/actions-gh-pages`.
+
+The rendered standards will then be viewable at:
+```
+https://<your-username>.github.io/<your-repo>/
+```
+
+
+## GitHub Pages deployment
+
+This repo is preconfigured to publish a Quarto website via **GitHub Pages** using Actions.
+
+### Steps
+1. Create a new GitHub repo (e.g., `r-package-standards`) and push these files.
+2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+3. Ensure your default branch is `main`. The workflow `.github/workflows/publish.yml` will render the site on each push to `main`.
+4. (Optional) Replace the GitHub link in `_quarto.yml` navbar with your repo URL.
+5. Visit the Pages URL shown in Settings once the workflow completes.
+
+### Local preview
+```bash
+# Install Quarto: https://quarto.org/docs/get-started/
+make preview
+# or
+quarto preview
+```

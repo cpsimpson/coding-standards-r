@@ -1,0 +1,13 @@
+---
+title: "R Package Usage Standards"
+---
+
+Welcome! This site provides concise, reproducible standards for managing R packages in research and analysis.
+
+- Prefer `pkg::fun()` for clarity
+- Attach sparingly; resolve conflicts explicitly (e.g., with **conflicted**)
+- Pin package versions with **renv**
+- Use `requireNamespace()` for optional deps inside your own functions
+- Record `sessionInfo()` or `sessioninfo::session_info()`
+
+Get started with the menu above or the sidebar.

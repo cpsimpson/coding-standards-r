@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "R Package Usage Standards"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Standards"
+        menu:
+          - text: "01 — Loading"
+            href: 01-loading.md
+          - text: "02 — Conflicts"
+            href: 02-conflicts.md
+          - text: "03 — Reproducibility"
+            href: 03-reproducibility.md
+          - text: "04 — Bootstrapping"
+            href: 04-bootstrapping.md
+          - text: "05 — Session Info"
+            href: 05-session-info.md
+          - text: "06 — Namespace Hygiene"
+            href: 06-namespace-hygiene.md
+          - text: "07 — Quarto Setup"
+            href: 07-quarto-setup.md
+          - text: "08 — Script Template"
+            href: 08-script-template.md
+          - text: "09 — TL;DR"
+            href: 09-tldr.md
+    right:
+      - text: "GitHub"
+        href: https://github.com/cpsimpson/coding-standards-r
+  sidebar:
+    style: "floating"
+    contents:
+      - index.qmd
+      - section: "Standards"
+        contents:
+          - 01-loading.md
+          - 02-conflicts.md
+          - 03-reproducibility.md
+          - 04-bootstrapping.md
+          - 05-session-info.md
+          - 06-namespace-hygiene.md
+          - 07-quarto-setup.md
+          - 08-script-template.md
+          - 09-tldr.md
+
+format:
+  html:
+    theme: default
+    toc: true
+    number-sections: false
+
+execute:
+  freeze: auto
